@@ -16,28 +16,28 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center">
           {/* Greeting */}
           <div className="animate-slide-up">
-            <p className="text-primary text-lg font-medium mb-4 tracking-wide">
+            <p className="text-white text-lg font-medium mb-4 tracking-wide drop-shadow-lg">
               Hello, I'm
             </p>
           </div>
 
           {/* Name */}
           <div className="animate-slide-up" style={{ animationDelay: '0.2s' }}>
-            <h1 className="text-6xl md:text-8xl font-bold font-space mb-6 bg-gradient-to-r from-white via-primary-glow to-accent bg-clip-text text-transparent">
-              Krishna Koushik
+            <h1 className="text-6xl md:text-8xl font-bold font-space mb-6 text-white drop-shadow-2xl">
+              Krishna <span className="text-transparent bg-gradient-to-r from-blue-300 to-purple-300 bg-clip-text">Koushik</span>
             </h1>
           </div>
 
           {/* Title */}
           <div className="animate-slide-up" style={{ animationDelay: '0.4s' }}>
-            <h2 className="text-2xl md:text-3xl font-semibold text-muted-foreground mb-8">
-              Aspiring <span className="text-primary">Software Developer</span>
+            <h2 className="text-2xl md:text-3xl font-semibold text-blue-100 mb-8 drop-shadow-lg">
+              Aspiring <span className="text-white font-bold">Software Developer</span>
             </h2>
           </div>
 
           {/* Description */}
           <div className="animate-slide-up" style={{ animationDelay: '0.6s' }}>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-12 leading-relaxed">
+            <p className="text-lg text-blue-100 max-w-2xl mx-auto mb-12 leading-relaxed drop-shadow-md">
               Passionate about creating innovative solutions with modern web technologies. 
               Experienced in designing real-world websites and building scalable applications 
               with cutting-edge frameworks and teamwork skills.
@@ -57,7 +57,7 @@ const Hero = () => {
             <Button 
               variant="outline" 
               size="lg"
-              className="border-primary/50 text-primary hover:bg-primary/10 px-8 py-3 rounded-full hover-lift"
+              className="border-white/50 text-white hover:bg-white/10 hover:border-white px-8 py-3 rounded-full hover-lift backdrop-blur-sm"
             >
               <Phone className="w-5 h-5 mr-2" />
               9553550242
@@ -97,8 +97,8 @@ const Hero = () => {
 
         {/* Scroll Indicator */}
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <div className="w-6 h-10 border-2 border-primary/50 rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-primary rounded-full mt-2 animate-pulse"></div>
+          <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
+            <div className="w-1 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
           </div>
         </div>
       </div>

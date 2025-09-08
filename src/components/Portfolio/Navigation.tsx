@@ -81,7 +81,7 @@ const Navigation = () => {
               {/* Social Links - Desktop Only */}
               <div className="hidden md:flex items-center space-x-3">
                 <a 
-                  href="https://github.com" 
+                  href="https://github.com/koushikmadire" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="p-2 rounded-full hover:bg-primary/10 transition-colors duration-300 group"
@@ -89,7 +89,7 @@ const Navigation = () => {
                   <Github className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
                 </a>
                 <a 
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/krishna-koushik-madire-47ab00272/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="p-2 rounded-full hover:bg-primary/10 transition-colors duration-300 group"
@@ -97,7 +97,7 @@ const Navigation = () => {
                   <Linkedin className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
                 </a>
                 <a 
-                  href="https://leetcode.com" 
+                  href="https://leetcode.com/u/KRISHNA_KOUSHIK_MADIRE/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="p-2 rounded-full hover:bg-primary/10 transition-colors duration-300 group"

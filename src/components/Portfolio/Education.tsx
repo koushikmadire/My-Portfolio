@@ -8,16 +8,24 @@ const Education = () => {
       institution: "Mallareddy Engineering College, Hyderabad",
       duration: "November 2022 - May 2026",
       location: "Telangana, India",
-      grade: "8.11 CGPA",
+      grade: "7.01 CGPA",
       type: "Bachelor's"
     },
     {
-      degree: "Intermediate Score: 814",
+      degree: "Intermediate",
       institution: "Narayanal Junior College, Hyderabad", 
       duration: "May 2020 - May 2022",
       location: "Telangana, India",
       grade: "814/1000",
       type: "Intermediate"
+    },
+    {
+      degree: "SSC",
+      institution: "Telangana Model School, Shankampet-A", 
+      duration: "May 2020 - May 2022",
+      location: "Telangana, India",
+      grade: "9.2 GPA",
+      type: "Secondary School Certificate"
     }
   ];
 
@@ -98,11 +106,11 @@ const Education = () => {
             <div className="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center mx-auto mb-4 animate-glow">
               <GraduationCap className="w-6 h-6 text-white" />
             </div>
-            <h3 className="text-xl font-semibold mb-2">Academic Excellence</h3>
+            {/* <h3 className="text-xl font-semibold mb-2">Academic Excellence</h3>
             <p className="text-muted-foreground">
               Consistently maintaining high academic standards while actively participating in 
               practical projects and skill development initiatives.
-            </p>
+            </p> */}
           </div>
         </Card>
       </div>

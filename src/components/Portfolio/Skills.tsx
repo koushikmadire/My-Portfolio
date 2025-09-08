@@ -13,7 +13,7 @@ const Skills = () => {
     {
       title: "Frameworks & Libraries", 
       icon: <Globe className="w-6 h-6" />,
-      skills: ["ReactJS", "Node.js", "ExpressJS", "MongoDB", "Bootstrap", "GenAI", "Tailwind CSS"],
+      skills: ["ReactJS", "Node.js", "ExpressJS", "MongoDB", "Bootstrap", "Tailwind CSS", "NumPy", "Pandas", "Matplotlib", "Scikit-Learn", "TensorFlow", "OpenCV"],
       color: "from-green-500 to-teal-600"
     },
     {

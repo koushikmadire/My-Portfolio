@@ -23,9 +23,8 @@ const Hero = () => {
 
           {/* Name */}
           <div className="animate-slide-up" style={{ animationDelay: '0.2s' }}>
-            <h1 className="text-6xl md:text-8xl font-bold font-space mb-6 text-white drop-shadow-2xl">
-              Krishna <span className="text-transparent bg-gradient-to-r from-blue-300 to-purple-300 bg-clip-text">Koushik</span>
-            </h1>
+            <h4 className="text-6xl md:text-8xl font-bold font-space mb-6 text-white drop-shadow-2xl">
+              Madire Krishna <span className="text-transparent bg-gradient-to-r from-blue-300 to-purple-300 bg-clip-text">Koushik</span></h4>
           </div>
 
           {/* Title */}
@@ -38,24 +37,24 @@ const Hero = () => {
           {/* Description */}
           <div className="animate-slide-up" style={{ animationDelay: '0.6s' }}>
             <p className="text-lg text-blue-100 max-w-2xl mx-auto mb-12 leading-relaxed drop-shadow-md">
-              Passionate about creating innovative solutions with modern web technologies. 
-              Experienced in designing real-world websites and building scalable applications 
+              Passionate about creating innovative solutions with modern web technologies.
+              Experienced in designing real-world websites and building scalable applications
               with cutting-edge frameworks and teamwork skills.
             </p>
           </div>
 
           {/* Contact Buttons */}
           <div className="animate-slide-up flex flex-wrap justify-center gap-4 mb-12" style={{ animationDelay: '0.8s' }}>
-            <Button 
-              size="lg" 
+            <Button
+              size="lg"
               className="bg-gradient-primary hover:opacity-90 text-white border-0 font-semibold px-8 py-3 rounded-full hover-lift"
             >
               <Mail className="w-5 h-5 mr-2" />
               koushikmadhro69@gmail.com
             </Button>
-            
-            <Button 
-              variant="outline" 
+
+            <Button
+              variant="outline"
               size="lg"
               className="border-white/50 text-white hover:bg-white/10 hover:border-white px-8 py-3 rounded-full hover-lift backdrop-blur-sm"
             >
@@ -66,27 +65,27 @@ const Hero = () => {
 
           {/* Social Links */}
           <div className="animate-slide-up flex justify-center gap-6" style={{ animationDelay: '1s' }}>
-            <a 
-              href="https://linkedin.com" 
-              target="_blank" 
+            <a
+              href="https://www.linkedin.com/in/krishna-koushik-madire-47ab00272/"
+              target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-card/40 backdrop-blur-xl border border-border/50 hover:bg-primary/20 hover:border-primary/50 transition-all duration-300 hover-lift group"
             >
               <Linkedin className="w-6 h-6 text-primary group-hover:text-white transition-colors" />
             </a>
-            
-            <a 
-              href="https://github.com" 
-              target="_blank" 
+
+            <a
+              href="https://github.com/koushikmadire"
+              target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-card/40 backdrop-blur-xl border border-border/50 hover:bg-primary/20 hover:border-primary/50 transition-all duration-300 hover-lift group"
             >
               <Github className="w-6 h-6 text-primary group-hover:text-white transition-colors" />
             </a>
-            
-            <a 
-              href="https://leetcode.com" 
-              target="_blank" 
+
+            <a
+              href="https://leetcode.com/u/KRISHNA_KOUSHIK_MADIRE/"
+              target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-card/40 backdrop-blur-xl border border-border/50 hover:bg-primary/20 hover:border-primary/50 transition-all duration-300 hover-lift group"
             >

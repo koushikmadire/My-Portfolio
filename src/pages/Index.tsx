@@ -1,7 +1,7 @@
 import Navigation from "@/components/Portfolio/Navigation";
 import Hero from "@/components/Portfolio/Hero";
 import Education from "@/components/Portfolio/Education";
-import Experience from "@/components/Portfolio/Experience";
+// import Experience from "@/components/Portfolio/Experience";
 import Projects from "@/components/Portfolio/Projects";
 import Skills from "@/components/Portfolio/Skills";
 import Contact from "@/components/Portfolio/Contact";
@@ -21,9 +21,9 @@ const Index = () => {
           <Education />
         </section>
         
-        <section id="experience">
+        {/* <section id="experience">
           <Experience />
-        </section>
+        </section> */}
         
         <section id="projects">
           <Projects />

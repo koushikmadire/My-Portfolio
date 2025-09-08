@@ -15,8 +15,8 @@ const Projects = () => {
       highlights: ["Real-time Data", "Responsive Design", "API Integration"]
     },
     {
-      title: "Eye Movement Cursor",
-      description: "Implemented real-time eye tracking using OpenCV and Dlib to accurately detect pupil movement and map gaze direction to screen coordinates for precise cursor control. Integrated blink detection algorithms to simulate mouse click events.",
+      title: "Eye Controllable Cursor",
+      description: "I developed a Club Council Management System to centralize club data and updates for students, admins, and super admins. It includes a simple interface for students to view events, register, and get notices, improving engagement. I also built role-based dashboards with React.js for efficient data management and accessibility.",
       technologies: ["Python", "OpenCV", "Dlib", "Computer Vision", "Eye Tracking"],
       date: "Nov 2023",
       icon: <Eye className="w-6 h-6" />,
@@ -24,7 +24,7 @@ const Projects = () => {
       highlights: ["Computer Vision", "Real-time Processing", "Accessibility"]
     },
     {
-      title: "MHRC Club Council Management System",
+      title: "MREC Club Council Management System",
       description: "Developed a Club Council Management System to centralize and simplify access to club data and updates for users, including students, club admins, and super admins. Implemented a user-friendly interface to view event details, register for events, and receive notices.",
       technologies: ["ReactJS", "MongoDB", "Node.JS", "ExpressJS", "Tailwind CSS"],
       date: "Nov 2024",
@@ -151,7 +151,7 @@ const Projects = () => {
         </div>
 
         {/* Portfolio CTA */}
-        <Card className="glass card-shadow mt-12 p-8 text-center animate-scale-in">
+        {/* <Card className="glass card-shadow mt-12 p-8 text-center animate-scale-in">
           <div className="max-w-2xl mx-auto">
             <div className="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center mx-auto mb-4 animate-glow">
               <Github className="w-6 h-6 text-white" />
@@ -165,7 +165,7 @@ const Projects = () => {
               View GitHub Profile
             </Button>
           </div>
-        </Card>
+        </Card> */}
       </div>
     </section>
   );

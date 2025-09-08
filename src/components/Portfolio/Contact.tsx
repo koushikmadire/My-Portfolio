@@ -30,19 +30,19 @@ const Contact = () => {
     {
       icon: <Linkedin className="w-6 h-6" />,
       label: "LinkedIn",
-      link: "https://linkedin.com",
+      link: "https://www.linkedin.com/in/krishna-koushik-madire-47ab00272/",
       color: "from-blue-500 to-blue-600"
     },
     {
       icon: <Github className="w-6 h-6" />,
-      label: "GitHub", 
-      link: "https://github.com",
+      label: "GitHub",
+      link: "https://github.com/koushikmadire",
       color: "from-gray-700 to-gray-900"
     },
     {
       icon: <ExternalLink className="w-6 h-6" />,
       label: "LeetCode",
-      link: "https://leetcode.com",
+      link: "https://leetcode.com/u/KRISHNA_KOUSHIK_MADIRE/",
       color: "from-orange-500 to-orange-600"
     }
   ];
@@ -72,17 +72,17 @@ const Contact = () => {
             {/* Gradient Border Effect */}
             <div className="absolute inset-0 bg-gradient-border rounded-lg opacity-20"></div>
             <div className="absolute inset-[1px] bg-card rounded-lg"></div>
-            
+
             <div className="relative z-10">
               <h3 className="text-2xl font-bold text-foreground mb-6">Send a Message</h3>
-              
+
               <form className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
                     <label className="text-sm font-medium text-foreground mb-2 block">
                       Name
                     </label>
-                    <Input 
+                    <Input
                       placeholder="Your Name"
                       className="bg-muted/50 border-border/50 focus:border-primary/50 transition-colors duration-300"
                     />
@@ -91,36 +91,36 @@ const Contact = () => {
                     <label className="text-sm font-medium text-foreground mb-2 block">
                       Email
                     </label>
-                    <Input 
+                    <Input
                       type="email"
                       placeholder="your@email.com"
                       className="bg-muted/50 border-border/50 focus:border-primary/50 transition-colors duration-300"
                     />
                   </div>
                 </div>
-                
+
                 <div>
                   <label className="text-sm font-medium text-foreground mb-2 block">
                     Subject
                   </label>
-                  <Input 
+                  <Input
                     placeholder="Project Discussion"
                     className="bg-muted/50 border-border/50 focus:border-primary/50 transition-colors duration-300"
                   />
                 </div>
-                
+
                 <div>
                   <label className="text-sm font-medium text-foreground mb-2 block">
                     Message
                   </label>
-                  <Textarea 
+                  <Textarea
                     placeholder="Tell me about your project or idea..."
                     rows={5}
                     className="bg-muted/50 border-border/50 focus:border-primary/50 transition-colors duration-300 resize-none"
                   />
                 </div>
-                
-                <Button 
+
+                <Button
                   type="submit"
                   className="w-full bg-gradient-primary hover:opacity-90 text-white border-0 py-3 font-semibold hover-lift"
                 >
@@ -138,10 +138,10 @@ const Contact = () => {
               {/* Gradient Border Effect */}
               <div className="absolute inset-0 bg-gradient-border rounded-lg opacity-20"></div>
               <div className="absolute inset-[1px] bg-card rounded-lg"></div>
-              
+
               <div className="relative z-10">
                 <h3 className="text-2xl font-bold text-foreground mb-6">Contact Information</h3>
-                
+
                 <div className="space-y-6">
                   {contactInfo.map((info, index) => (
                     <div key={index} className="flex items-center gap-4 animate-slide-in-right" style={{ animationDelay: `${index * 0.1}s` }}>
@@ -150,7 +150,7 @@ const Contact = () => {
                       </div>
                       <div>
                         <p className="text-sm text-muted-foreground">{info.label}</p>
-                        <a 
+                        <a
                           href={info.link}
                           className="text-foreground font-medium hover:text-primary transition-colors duration-300"
                         >
@@ -168,10 +168,10 @@ const Contact = () => {
               {/* Gradient Border Effect */}
               <div className="absolute inset-0 bg-gradient-border rounded-lg opacity-20"></div>
               <div className="absolute inset-[1px] bg-card rounded-lg"></div>
-              
+
               <div className="relative z-10">
                 <h3 className="text-xl font-bold text-foreground mb-6">Connect With Me</h3>
-                
+
                 <div className="grid grid-cols-3 gap-4">
                   {socialLinks.map((social, index) => (
                     <a
@@ -182,7 +182,7 @@ const Contact = () => {
                       className="group"
                     >
                       <div className={`w-full aspect-square bg-gradient-to-r ${social.color} rounded-xl flex items-center justify-center hover-lift hover:scale-110 transition-all duration-300 animate-scale-in`}
-                           style={{ animationDelay: `${index * 0.1}s` }}>
+                        style={{ animationDelay: `${index * 0.1}s` }}>
                         {social.icon}
                       </div>
                       <p className="text-center text-sm text-muted-foreground mt-2 group-hover:text-primary transition-colors duration-300">
@@ -199,7 +199,7 @@ const Contact = () => {
               {/* Gradient Border Effect */}
               <div className="absolute inset-0 bg-gradient-border rounded-lg opacity-20"></div>
               <div className="absolute inset-[1px] bg-card rounded-lg"></div>
-              
+
               <div className="relative z-10">
                 <div className="w-3 h-3 bg-green-500 rounded-full mx-auto mb-3 animate-pulse"></div>
                 <h4 className="text-lg font-semibold text-foreground mb-2">Available for Work</h4>

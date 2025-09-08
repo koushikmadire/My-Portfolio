@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen relative overflow-hidden bg-gradient-hero">
+    <section className="min-h-screen relative overflow-hidden bg-black">
       {/* Background Elements - Subtle */}
       <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-60 h-60 bg-primary/10 rounded-full blur-3xl animate-float"></div>

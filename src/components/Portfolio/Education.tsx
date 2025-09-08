@@ -13,7 +13,7 @@ const Education = () => {
     },
     {
       degree: "Intermediate",
-      institution: "Narayanal Junior College, Hyderabad", 
+      institution: "Narayanal Junior College, Hyderabad",
       duration: "May 2020 - May 2022",
       location: "Telangana, India",
       grade: "814/1000",
@@ -21,7 +21,7 @@ const Education = () => {
     },
     {
       degree: "SSC",
-      institution: "Telangana Model School, Shankampet-A", 
+      institution: "Telangana Model School, Shankampet-A",
       duration: "May 2020 - May 2022",
       location: "Telangana, India",
       grade: "9.2 GPA",
@@ -45,7 +45,7 @@ const Education = () => {
         {/* Education Timeline */}
         <div className="space-y-8">
           {education.map((edu, index) => (
-            <Card 
+            <Card
               key={index}
               className="glass card-shadow hover-lift hover-glow relative overflow-hidden p-8 animate-slide-in-left"
               style={{ animationDelay: `${index * 0.2}s` }}
@@ -53,7 +53,7 @@ const Education = () => {
               {/* Gradient Border Effect */}
               <div className="absolute inset-0 bg-gradient-border rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="absolute inset-[1px] bg-card rounded-lg"></div>
-              
+
               <div className="relative z-10 flex flex-col md:flex-row md:items-center gap-6">
                 {/* Icon */}
                 <div className="flex-shrink-0">
@@ -72,7 +72,7 @@ const Education = () => {
                       <p className="text-primary font-medium mb-2">
                         {edu.institution}
                       </p>
-                      
+
                       <div className="flex flex-col sm:flex-row gap-4 text-muted-foreground">
                         <div className="flex items-center gap-2">
                           <Calendar className="w-4 h-4" />
@@ -101,18 +101,18 @@ const Education = () => {
         </div>
 
         {/* Achievement Highlight */}
-        <Card className="glass card-shadow mt-12 p-8 text-center animate-scale-in">
+        {/* <Card className="glass card-shadow mt-12 p-8 text-center animate-scale-in">
           <div className="max-w-2xl mx-auto">
             <div className="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center mx-auto mb-4 animate-glow">
               <GraduationCap className="w-6 h-6 text-white" />
-            </div>
-            {/* <h3 className="text-xl font-semibold mb-2">Academic Excellence</h3>
+            </div> */}
+        {/* <h3 className="text-xl font-semibold mb-2">Academic Excellence</h3>
             <p className="text-muted-foreground">
               Consistently maintaining high academic standards while actively participating in 
               practical projects and skill development initiatives.
             </p> */}
-          </div>
-        </Card>
+        {/* </div>
+        </Card> */}
       </div>
     </section>
   );
